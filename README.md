@@ -1,40 +1,50 @@
 [![Diyan Manouchehri — Web engineering and brand identity at DUORA](./assets/duora-studio.svg)](https://duoradesign.com/)
 
-<img align="right" width="124" src="./assets/diyan.jpg" alt="Diyan Manouchehri">
+## Diyan Manouchehri · Web developer & brand designer
 
-## Hi, I’m Diyan Manouchehri.
-
-At **[DUORA](https://duoradesign.com/)**, I design brand identities and build multilingual websites for manufacturers and industrial suppliers.
-
-I build the tools buyers use to choose a product, specify dimensions and request a quote.
+I design logos and build websites at **[DUORA](https://duoradesign.com/)**. For industrial clients, that means taking a buyer from a product catalog to a precise request for a quote.
 
 **[Discuss a project ↗](https://duoradesign.com/#contact)**　·　[LinkedIn](https://www.linkedin.com/in/diyan-manouchehri-174114456/)　·　[Studio Instagram](https://www.instagram.com/duora.design/)
 
+## Project portfolio
+
+| Project | What I designed and built | Explore |
+| :--- | :--- | :--- |
+| **[DUORA Studio](https://github.com/Diyanjrvs/duora-studio)** | Portfolio, bilingual typography, motion and a PHP contact form | [Motion study](https://github.com/Diyanjrvs/duora-studio/blob/main/index.html) |
+| **[Pooya Sanat Maham](https://github.com/Diyanjrvs/pooya-sanat-maham)** | Product selection, size validation and multi-item orders | [JavaScript tests](https://github.com/Diyanjrvs/pooya-sanat-maham/blob/main/configurator.mjs) |
+| **[Pooya Felez Omid](https://github.com/Diyanjrvs/pooya-felez-omid)** | Four-language catalog, technical inquiries and supplier registration | [RFQ demo](https://github.com/Diyanjrvs/pooya-felez-omid/blob/main/index.html) |
+| **[PSM visual identity](https://github.com/Diyanjrvs/psm-brand-identity)** | Logo concept, geometric construction and digital applications | [Design process](https://duoradesign.com/work/pooya-sanat-maham/) |
+
+| [![Door configuration website](./assets/psm.jpg)](https://github.com/Diyanjrvs/pooya-sanat-maham) | [![Multilingual industrial supply website](./assets/pfo.jpg)](https://github.com/Diyanjrvs/pooya-felez-omid) |
+| :--- | :--- |
+| **Manufacturing** · [Visit Pooya Sanat Maham ↗](https://psm-industries.com/) | **Industrial supply** · [Visit Pooya Felez Omid ↗](https://pfomid.com/) |
+
+## Skills in practice
+
+<img align="right" width="36%" alt="Original PSM logo by Diyan Manouchehri" src="https://raw.githubusercontent.com/Diyanjrvs/psm-brand-identity/main/cover.png">
+
+**Development** · HTML, CSS, JavaScript, PHP, SVG, Git  
+**Interface design** · Responsive layouts, RTL/LTR typography, product configurators and forms  
+**Branding** · Logo design, visual identity, art direction and motion
+
 <br clear="right">
 
-## Selected work
+## Project activity
 
-| [Pooya Sanat Maham ↗](https://psm-industries.com/) | [Pooya Felez Omid ↗](https://pfomid.com/) |
-| :--- | :--- |
-| [![Product website for Pooya Sanat Maham](./assets/psm.jpg)](https://psm-industries.com/) | [![Industrial supply website for Pooya Felez Omid](./assets/pfo.jpg)](https://pfomid.com/) |
-| **Manufacturing · Product configuration** | **Industrial supply · International trade** |
-| A buyer chooses a door frame, selects dimensions and finish, then adds quantities to a single request for a pro forma invoice. | Buyers browse catalogs in Persian, English, Arabic or Kurdish. A structured quote request captures grade, dimensions, quantity and destination. |
-| [Website design](https://duoradesign.com/work/pooya-sanat-maham.html) · [Logo design](https://duoradesign.com/work/pooya-sanat-maham/) | [Multilingual website design](https://duoradesign.com/work/pooya-felez-omid.html) |
+Follow the public case studies and code examples as they evolve.
 
-## Inside DUORA
-
-I work across visual identity, interface design and development. On a bilingual site, that means testing how a product table reads in both directions. On a sales form, it means checking what lands in the inbox after a customer clicks **Send**.
-
-**Tools**　HTML · CSS · JavaScript · TypeScript · React · PHP · Tailwind CSS · Git
+[Studio commits](https://github.com/Diyanjrvs/duora-studio/commits/main/)　·　[Product configurator](https://github.com/Diyanjrvs/pooya-sanat-maham/commits/main/)　·　[Quote requests](https://github.com/Diyanjrvs/pooya-felez-omid/commits/main/)　·　[Logo & identity](https://github.com/Diyanjrvs/psm-brand-identity/commits/main/)
 
 <details>
-<summary><b>معرفی فارسی و نمونه‌کارها</b></summary>
+<summary><b>معرفی فارسی و پروژه‌ها</b></summary>
 
-<p dir="rtl">من دیان منوچهری هستم. در دایورا روی طراحی سایت، هویت بصری و توسعه وب کار می‌کنم. بخشی از کارم طراحی ابزارهایی است که مشتری با آن‌ها بتواند مشخصات محصول را انتخاب کند و درخواست قیمت دقیقی بفرستد.</p>
+<p dir="rtl">من دیان منوچهری هستم. در دایورا روی طراحی لوگو و هویت بصری، طراحی رابط کاربری و توسعه وب‌سایت‌های چندزبانه کار می‌کنم.</p>
 
 <ul dir="rtl">
-<li><a href="https://psm-industries.com/">پویا صنعت مهام</a> — طراحی لوگو و سایت تولیدی، انتخاب ابعاد و پوشش محصول و درخواست پیش‌فاکتور</li>
-<li><a href="https://pfomid.com/">پویا فلز امید</a> — طراحی سایت صنعتی به چهار زبان، کاتالوگ محصولات و فرم استعلام فنی</li>
+<li><a href="https://github.com/Diyanjrvs/duora-studio">دایورا</a> — طراحی و توسعه سایت استودیو، تایپوگرافی فارسی، حرکت و فرم شروع پروژه</li>
+<li><a href="https://github.com/Diyanjrvs/pooya-sanat-maham">سایت پویا صنعت مهام</a> — طراحی مسیر انتخاب محصول، کنترل ابعاد و ثبت سفارش چندقلمی</li>
+<li><a href="https://github.com/Diyanjrvs/pooya-felez-omid">سایت پویا فلز امید</a> — کاتالوگ چهارزبانه، استعلام فنی و ثبت اطلاعات تأمین‌کننده</li>
+<li><a href="https://github.com/Diyanjrvs/psm-brand-identity">هویت بصری پویا صنعت مهام</a> — طراحی لوگو، ساختار هندسی نشان و کاربرد آن در سایت</li>
 </ul>
 
 <p dir="rtl"><a href="https://duoradesign.com/#contact">گفت‌وگو درباره پروژه شما</a></p>
