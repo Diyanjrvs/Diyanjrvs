@@ -1,73 +1,48 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Diyan Azmoon — Digital Systems · Web Engineering" width="100%" />
-</p>
+[![Diyan Azmoon — Web engineering and brand identity at DUORA](./assets/duora-studio.svg)](https://duoradesign.com/)
 
-<p align="center">
-  I build <b>production-ready digital systems</b> for real businesses — from premium multilingual websites to secure workflows, automation and deployment systems.
-</p>
+<img align="right" width="124" src="./assets/diyan.jpg" alt="Diyan Azmoon">
 
-<p align="center">
-  <a href="https://pfomid.com"><img src="https://img.shields.io/badge/PFOMID-LIVE%20PROJECT-C9A85D?style=for-the-badge&labelColor=0D1117" /></a>
-  <a href="https://github.com/Diyanjrvs/pfomid_website"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github" /></a>
-</p>
+## Hi, I’m Diyan.
 
----
+I design and build websites at **[DUORA](https://duoradesign.com/)**. My work starts with a question a customer needs answered. Which product fits my project? Can I get a quote in my language? What does the sales team need from me?
 
-## Selected Project
+I turn those questions into product selectors, multilingual catalogs and quotation forms.
 
-### POOYA FELEZ OMID
-**Industrial supply · International trade · Digital infrastructure**
+**[Discuss a project ↗](https://duoradesign.com/#contact)**　·　[LinkedIn](https://www.linkedin.com/in/diyan-manouchehri-174114456/)　·　[Studio Instagram](https://www.instagram.com/duora.design/)
 
-A production website and operational platform built around real company workflows.
+<br clear="right">
 
-- FA / EN / AR / KU multilingual architecture
-- premium responsive product & catalog experience
-- RFQ, vendor and supplier workflows
-- secure PHP form handling and anti-abuse controls
-- SEO, deployment and release operations
-- Git-based versioning and maintainable production structure
+## Selected work
 
-**Live:** [pfomid.com](https://pfomid.com)  
-**Repo:** [Diyanjrvs/pfomid_website](https://github.com/Diyanjrvs/pfomid_website)
+| [Pooya Sanat Maham ↗](https://psm-industries.com/) | [Pooya Felez Omid ↗](https://pfomid.com/) |
+| :--- | :--- |
+| [![Product website for Pooya Sanat Maham](./assets/psm.jpg)](https://psm-industries.com/) | [![Industrial supply website for Pooya Felez Omid](./assets/pfo.jpg)](https://pfomid.com/) |
+| **Manufacturing · Product configuration** | **Industrial supply · International trade** |
+| A buyer chooses a door frame, selects dimensions and finish, then adds quantities to a single request for a pro forma invoice. | Buyers browse catalogs in Persian, English, Arabic or Kurdish. A structured quote request captures grade, dimensions, quantity and destination. |
+| [Website design](https://duoradesign.com/work/pooya-sanat-maham.html) · [Logo design](https://duoradesign.com/work/pooya-sanat-maham/) | [Multilingual website design](https://duoradesign.com/work/pooya-felez-omid.html) |
 
----
+## Inside DUORA
 
-## Stack
+I work across visual identity, interface design and development. On a bilingual site, that means testing how a product table reads in both directions. On a sales form, it means checking what lands in the inbox after a customer clicks **Send**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,php,tailwind,git,github,vscode&perline=10" />
-</p>
+**Tools**　HTML · CSS · JavaScript · TypeScript · React · PHP · Tailwind CSS · Git
 
----
+<details>
+<summary><b>معرفی فارسی و نمونه‌کارها</b></summary>
 
-## What I Care About
+<p dir="rtl">من دیان هستم. در دایورا روی طراحی سایت، هویت بصری و توسعه وب کار می‌کنم. بخشی از کارم طراحی ابزارهایی است که مشتری با آن‌ها بتواند مشخصات محصول را انتخاب کند و درخواست قیمت دقیقی بفرستد.</p>
 
-```text
-01  Strong visual systems
-02  Clean and maintainable structure
-03  Responsive behavior across every device
-04  Secure production workflows
-05  Automation that saves real business time
-06  Shipping complete work — not half-finished concepts
-```
+<ul dir="rtl">
+<li><a href="https://psm-industries.com/">پویا صنعت مهام</a> — طراحی لوگو و سایت تولیدی، انتخاب ابعاد و پوشش محصول و درخواست پیش‌فاکتور</li>
+<li><a href="https://pfomid.com/">پویا فلز امید</a> — طراحی سایت صنعتی به چهار زبان، کاتالوگ محصولات و فرم استعلام فنی</li>
+</ul>
 
----
+<p dir="rtl"><a href="https://duoradesign.com/#contact">گفت‌وگو درباره پروژه شما</a></p>
 
-## Currently Building
+</details>
 
-- production web architecture
-- business workflow automation
-- multilingual digital products
-- secure form & data pipelines
-- version control and deployment systems
-- premium responsive interfaces
+## Have a project in mind?
 
----
+Send me your website or product catalog and tell me what you want customers to do next.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Diyanjrvs&theme=dark&hide_border=true&background=0D1117&ring=C9A85D&fire=C9A85D&currStreakLabel=C9A85D" />
-</p>
-
-<p align="center">
-  <sub>Building useful systems for real-world businesses.</sub>
-</p>
+**[Start a conversation with DUORA →](https://duoradesign.com/#contact)**
