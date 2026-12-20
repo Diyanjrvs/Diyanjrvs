@@ -1,12 +1,12 @@
-[![Diyan Azmoon — Web engineering and brand identity at DUORA](./assets/duora-studio.svg)](https://duoradesign.com/)
+[![Diyan Manouchehri — Web engineering and brand identity at DUORA](./assets/duora-studio.svg)](https://duoradesign.com/)
 
-<img align="right" width="124" src="./assets/diyan.jpg" alt="Diyan Azmoon">
+<img align="right" width="124" src="./assets/diyan.jpg" alt="Diyan Manouchehri">
 
-## Hi, I’m Diyan.
+## Hi, I’m Diyan Manouchehri.
 
-I design and build websites at **[DUORA](https://duoradesign.com/)**. My work starts with a question a customer needs answered. Which product fits my project? Can I get a quote in my language? What does the sales team need from me?
+At **[DUORA](https://duoradesign.com/)**, I design brand identities and build multilingual websites for manufacturers and industrial suppliers.
 
-I turn those questions into product selectors, multilingual catalogs and quotation forms.
+I build the tools buyers use to choose a product, specify dimensions and request a quote.
 
 **[Discuss a project ↗](https://duoradesign.com/#contact)**　·　[LinkedIn](https://www.linkedin.com/in/diyan-manouchehri-174114456/)　·　[Studio Instagram](https://www.instagram.com/duora.design/)
 
@@ -30,7 +30,7 @@ I work across visual identity, interface design and development. On a bilingual 
 <details>
 <summary><b>معرفی فارسی و نمونه‌کارها</b></summary>
 
-<p dir="rtl">من دیان هستم. در دایورا روی طراحی سایت، هویت بصری و توسعه وب کار می‌کنم. بخشی از کارم طراحی ابزارهایی است که مشتری با آن‌ها بتواند مشخصات محصول را انتخاب کند و درخواست قیمت دقیقی بفرستد.</p>
+<p dir="rtl">من دیان منوچهری هستم. در دایورا روی طراحی سایت، هویت بصری و توسعه وب کار می‌کنم. بخشی از کارم طراحی ابزارهایی است که مشتری با آن‌ها بتواند مشخصات محصول را انتخاب کند و درخواست قیمت دقیقی بفرستد.</p>
 
 <ul dir="rtl">
 <li><a href="https://psm-industries.com/">پویا صنعت مهام</a> — طراحی لوگو و سایت تولیدی، انتخاب ابعاد و پوشش محصول و درخواست پیش‌فاکتور</li>
