@@ -1,6 +1,8 @@
 [![Diyan Manouchehri • Full-stack developer and brand designer at DUORA](./assets/diyan-duora.svg)](https://duoradesign.com/)
 
-I design brand identities and build multilingual websites at **[DUORA](https://duoradesign.com/)**. My work connects industrial catalogs to the tools buyers and sales teams use to configure products, request quotes and plan production.
+I’m **Diyan Manouchehri**, co-founder of **[DUORA](https://duoradesign.com/)**. I design brand identities and build multilingual websites for manufacturers and suppliers. My work covers the logo, the interface and the software behind product selection, pricing and quote requests.
+
+<p dir="rtl"><b>دیان منوچهری</b>، هم‌بنیان‌گذار <a href="https://duoradesign.com/fa/">داورا</a> هستم. برای شرکت‌های صنعتی سایت چندزبانه، سامانهٔ سفارش و هویت بصری طراحی می‌کنم. <a href="https://duoradesign.com/fa/?inquiry=1#contact">درخواست مشاوره به فارسی ↗</a></p>
 
 <a href="https://duoradesign.com/#contact"><img src="./assets/start-project.svg" width="205" alt="Start a project with DUORA"></a>
 
@@ -11,28 +13,30 @@ I design brand identities and build multilingual websites at **[DUORA](https://d
 
 <p dir="rtl"><a href="https://github.com/users/Diyanjrvs/projects/1">مشاهده برد پروژه‌ها و گزارش فنی کارها</a></p>
 
-<p dir="rtl">من دیان منوچهری هستم. در دایورا روی طراحی لوگو و هویت بصری، طراحی رابط کاربری و توسعه وب‌سایت‌های چندزبانه کار می‌کنم. کارم از طراحی و پیاده‌سازی رابط تا برنامه‌نویسی سمت سرور، پایگاه داده، آزمون، سئوی فنی و انتشار سایت را در بر می‌گیرد.</p>
+<p dir="rtl">کارم از طراحی و پیاده‌سازی رابط تا برنامه‌نویسی سمت سرور، پایگاه داده، آزمون، سئوی فنی و انتشار سایت را در بر می‌گیرد.</p>
 
 <p dir="rtl"><a href="https://diyanjrvs.github.io/duora-studio/#motion">موج تعاملی</a> · <a href="https://diyanjrvs.github.io/duora-studio/#frames">انتخاب چارچوب</a> · <a href="https://diyanjrvs.github.io/duora-studio/#quote">استعلام چهارزبانه</a> · <a href="https://diyanjrvs.github.io/duora-studio/#identity">ساختار لوگو</a></p>
 
 <ul dir="rtl">
-<li><a href="https://github.com/Diyanjrvs/duora-studio">دایورا</a> — طراحی و توسعه سایت استودیو، تایپوگرافی فارسی، انیمیشن تعاملی، فرم PHP و سئوی فنی</li>
+<li><a href="https://github.com/Diyanjrvs/duora-studio">داورا</a> — طراحی و توسعه سایت استودیو، تایپوگرافی فارسی، انیمیشن تعاملی، فرم PHP و سئوی فنی</li>
 <li><a href="https://github.com/Diyanjrvs/pooya-sanat-maham">سایت پویا صنعت مهام</a> — طراحی مسیر انتخاب محصول، مدیریت قیمت، موجودی، سفارش و پیش‌فاکتور با PHP و MySQL</li>
 <li><a href="https://github.com/Diyanjrvs/pooya-felez-omid">سایت پویا فلز امید</a> — کاتالوگ چهارزبانه، استعلام، پیوست صوتی، نقشه، بررسی خودکار و بسته‌بندی سایت</li>
 <li><a href="https://github.com/Diyanjrvs/psm-brand-identity">هویت بصری پویا صنعت مهام</a> — طراحی لوگو، نمایش تعاملی فرایند طراحی و بررسی هندسه SVG با پایتون</li>
 </ul>
 
-<p dir="rtl"><a href="https://duoradesign.com/#contact">گفت‌وگو درباره پروژه شما</a></p>
+<p dir="rtl"><a href="https://duoradesign.com/fa/?inquiry=1#contact">گفت‌وگو درباره پروژه شما</a></p>
 
 </details>
 
 ## Selected work
 
+**Try the demos** · [Configure a door frame](https://diyanjrvs.github.io/duora-studio/#frames) · [Build a quote request](https://diyanjrvs.github.io/duora-studio/#quote) · [Explore the logo](https://diyanjrvs.github.io/duora-studio/#identity)
+
 | [![DUORA Digital Studio](./assets/studio-motion.svg)](https://github.com/Diyanjrvs/duora-studio) | [![PSM industrial monogram](https://raw.githubusercontent.com/Diyanjrvs/psm-brand-identity/main/cover.png)](https://github.com/Diyanjrvs/psm-brand-identity) |
 | :--- | :--- |
-| **[DUORA Studio](https://github.com/Diyanjrvs/duora-studio)**<br>Persian typography, interactive motion and a PHP inquiry form.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#motion)** · [Visit studio ↗](https://duoradesign.com/) · [Motion code](https://github.com/Diyanjrvs/duora-studio/blob/main/motion.js) | **[PSM visual identity](https://github.com/Diyanjrvs/psm-brand-identity)**<br>I combined the P and M into one mark and built a five-stage presentation.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#identity)** · [See the process ↗](https://duoradesign.com/work/pooya-sanat-maham/) · [SVG checks](https://github.com/Diyanjrvs/psm-brand-identity/blob/main/inspect.py) |
+| **[DUORA Studio](https://github.com/Diyanjrvs/duora-studio)**<br>I built the English and Persian site, its interactive motion, PHP inquiry form and bilingual search metadata.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#motion)** · [Visit studio ↗](https://duoradesign.com/) · [Motion code](https://github.com/Diyanjrvs/duora-studio/blob/main/motion.js) | **[PSM visual identity](https://github.com/Diyanjrvs/psm-brand-identity)**<br>I combined the P and M into one mark and built a five-stage presentation.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#identity)** · [See the process ↗](https://duoradesign.com/work/pooya-sanat-maham/) · [SVG checks](https://github.com/Diyanjrvs/psm-brand-identity/blob/main/inspect.py) |
 | [![Pooya Sanat Maham manufacturing site](./assets/psm.jpg)](https://github.com/Diyanjrvs/pooya-sanat-maham) | [![Pooya Felez Omid supply website](./assets/pfo.jpg)](https://github.com/Diyanjrvs/pooya-felez-omid) |
-| **[Pooya Sanat Maham](https://github.com/Diyanjrvs/pooya-sanat-maham)**<br>Door configuration, stock allocation and printable quotes with PHP and MySQL.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#frames)** · [Visit website ↗](https://psm-industries.com/) · [Order rules](https://github.com/Diyanjrvs/pooya-sanat-maham/blob/main/rules.js) | **[Pooya Felez Omid](https://github.com/Diyanjrvs/pooya-felez-omid)**<br>48 pages in four languages, technical quote requests and supplier voice notes.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#quote)** · [Visit website ↗](https://pfomid.com/) · [RFQ code](https://github.com/Diyanjrvs/pooya-felez-omid/blob/main/preview.js) |
+| **[Pooya Sanat Maham](https://github.com/Diyanjrvs/pooya-sanat-maham)**<br>I built a PHP and MySQL ordering system that checks stock and turns door frame selections into printable quotes.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#frames)** · [Visit website ↗](https://psm-industries.com/) · [Order rules](https://github.com/Diyanjrvs/pooya-sanat-maham/blob/main/rules.js) | **[Pooya Felez Omid](https://github.com/Diyanjrvs/pooya-felez-omid)**<br>I built a four-language catalog with technical quote requests and voice attachments for suppliers.<br><br>**[Live demo ↗](https://diyanjrvs.github.io/duora-studio/#quote)** · [Visit website ↗](https://pfomid.com/) · [RFQ code](https://github.com/Diyanjrvs/pooya-felez-omid/blob/main/preview.js) |
 
 ## Languages & tools
 
@@ -60,6 +64,8 @@ HTML · CSS · JavaScript · PHP · Python · Java · MySQL · Node.js · Git ·
 **Commit history**　[Studio](https://github.com/Diyanjrvs/duora-studio/commits/main/) · [Identity](https://github.com/Diyanjrvs/psm-brand-identity/commits/main/) · [Manufacturing](https://github.com/Diyanjrvs/pooya-sanat-maham/commits/main/) · [Supply](https://github.com/Diyanjrvs/pooya-felez-omid/commits/main/)
 
 ## Have a project in mind?
+
+<p dir="rtl"><a href="https://duoradesign.com/fa/work/pooya-sanat-maham.html">سایت کارخانه</a> · <a href="https://duoradesign.com/fa/work/pooya-felez-omid.html">کاتالوگ چهارزبانه</a> · <a href="https://duoradesign.com/fa/work/pooya-sanat-maham/">طراحی لوگو</a> · <a href="https://duoradesign.com/fa/website-design-cost/">برآورد هزینه طراحی سایت</a></p>
 
 Send me your website or catalog and tell me what you want customers to do next.
 
