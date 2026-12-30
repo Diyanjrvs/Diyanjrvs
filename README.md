@@ -28,6 +28,18 @@ I’m **Diyan Manouchehri**, co-founder of **[DUORA](https://duoradesign.com/)**
 
 </details>
 
+## Featured project · DUORA Editions
+
+**[Configure the Arc chair ↗](https://diyanjrvs.github.io/duora-studio/editions.html#piece)**　·　[Material library](https://diyanjrvs.github.io/duora-studio/editions.html#materials)　·　[Order desk](https://diyanjrvs.github.io/duora-studio/editions.html#orders)　·　[Code](https://github.com/Diyanjrvs/duora-studio/blob/main/docs/editions.html)
+
+I built a furniture storefront and a workshop dashboard around one inventory model. Change the oak finish, place a sample order and follow it through packing and dispatch.
+
+<p dir="rtl">در <a href="https://diyanjrvs.github.io/duora-studio/editions.html">دموی داورا</a> روکش و تعداد صندلی را انتخاب کنید. بعد از ثبت سفارش آزمایشی، موجودی را بررسی کنید و از سفارش‌های ارسال‌شده خروجی CSV بگیرید.</p>
+
+## Live websites
+
+[DUORA · Digital studio](https://duoradesign.com/)　·　[Pooya Felez Omid · Industrial supply](https://pfomid.com/)　·　[Pooya Sanat Maham · Manufacturing](https://psm-industries.com/)
+
 ## Selected work
 
 | [![DUORA Digital Studio](./assets/studio-motion.svg)](https://github.com/Diyanjrvs/duora-studio) | [![Pooya Felez Omid supply website](./assets/pfo.jpg)](https://github.com/Diyanjrvs/pooya-felez-omid) |
