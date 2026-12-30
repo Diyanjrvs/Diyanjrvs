@@ -28,6 +28,12 @@ I’m **Diyan Manouchehri**, co-founder of **[DUORA](https://duoradesign.com/)**
 
 </details>
 
+## VELORA · Furniture store
+
+**[Open the original storefront ↗](https://dariush7869.github.io/velora-store/)**　·　[Source code](https://github.com/dariush7869/velora-store)　·　By [Dariush Manouchehri](https://github.com/dariush7869)
+
+Compare up to three pieces, preview different finishes and arrange furniture to scale in Room Studio before adding it to a demo shopping bag.
+
 ## Featured project · DUORA Editions
 
 **[Configure the Arc chair ↗](https://diyanjrvs.github.io/duora-studio/editions.html#piece)**　·　[Material library](https://diyanjrvs.github.io/duora-studio/editions.html#materials)　·　[Order desk](https://diyanjrvs.github.io/duora-studio/editions.html#orders)　·　[Code](https://github.com/Diyanjrvs/duora-studio/blob/main/docs/editions.html)
